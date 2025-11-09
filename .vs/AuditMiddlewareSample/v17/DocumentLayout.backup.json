@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AuditMiddlewareSample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41B02884-3DBC-4396-B975-E39F717741B8}|src\\AuditMiddlewareSample\\AuditMiddlewareSample.csproj|d:\\auditmiddlewaresample\\src\\auditmiddlewaresample\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B02884-3DBC-4396-B975-E39F717741B8}|src\\AuditMiddlewareSample\\AuditMiddlewareSample.csproj|solutionrelative:src\\auditmiddlewaresample\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B02884-3DBC-4396-B975-E39F717741B8}|src\\AuditMiddlewareSample\\AuditMiddlewareSample.csproj|d:\\auditmiddlewaresample\\src\\auditmiddlewaresample\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{41B02884-3DBC-4396-B975-E39F717741B8}|src\\AuditMiddlewareSample\\AuditMiddlewareSample.csproj|solutionrelative:src\\auditmiddlewaresample\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B02884-3DBC-4396-B975-E39F717741B8}|src\\AuditMiddlewareSample\\AuditMiddlewareSample.csproj|d:\\auditmiddlewaresample\\src\\auditmiddlewaresample\\middleware\\auditmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B02884-3DBC-4396-B975-E39F717741B8}|src\\AuditMiddlewareSample\\AuditMiddlewareSample.csproj|solutionrelative:src\\auditmiddlewaresample\\middleware\\auditmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B02884-3DBC-4396-B975-E39F717741B8}|src\\AuditMiddlewareSample\\AuditMiddlewareSample.csproj|d:\\auditmiddlewaresample\\src\\auditmiddlewaresample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B02884-3DBC-4396-B975-E39F717741B8}|src\\AuditMiddlewareSample\\AuditMiddlewareSample.csproj|solutionrelative:src\\auditmiddlewaresample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuditMiddleware.cs",
+              "DocumentMoniker": "D:\\AuditMiddlewareSample\\src\\AuditMiddlewareSample\\Middleware\\AuditMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\AuditMiddlewareSample\\Middleware\\AuditMiddleware.cs",
+              "ToolTip": "D:\\AuditMiddlewareSample\\src\\AuditMiddlewareSample\\Middleware\\AuditMiddleware.cs",
+              "RelativeToolTip": "src\\AuditMiddlewareSample\\Middleware\\AuditMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:37:10.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\AuditMiddlewareSample\\src\\AuditMiddlewareSample\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "src\\AuditMiddlewareSample\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\AuditMiddlewareSample\\src\\AuditMiddlewareSample\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "src\\AuditMiddlewareSample\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:33:33.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AuditMiddlewareSample\\src\\AuditMiddlewareSample\\Program.cs",
+              "RelativeDocumentMoniker": "src\\AuditMiddlewareSample\\Program.cs",
+              "ToolTip": "D:\\AuditMiddlewareSample\\src\\AuditMiddlewareSample\\Program.cs",
+              "RelativeToolTip": "src\\AuditMiddlewareSample\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB8AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:30:28.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\AuditMiddlewareSample\\src\\AuditMiddlewareSample\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\AuditMiddlewareSample\\appsettings.Development.json",
+              "ToolTip": "D:\\AuditMiddlewareSample\\src\\AuditMiddlewareSample\\appsettings.Development.json",
+              "RelativeToolTip": "src\\AuditMiddlewareSample\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-02T18:30:01.64Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
